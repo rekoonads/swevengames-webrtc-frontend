@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "installCommand": "npm install",
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://swevng-cjevdpdtcmehgaea.centralindia-01.azurewebsites.net",
+    "NEXT_PUBLIC_WEBRTC_HOST": "https://swevng-cjevdpdtcmehgaea.centralindia-01.azurewebsites.net",
+    "NEXT_PUBLIC_SIGNALING_URL": "wss://swevng-cjevdpdtcmehgaea.centralindia-01.azurewebsites.net",
+    "NEXT_PUBLIC_APP_DOMAIN": "https://swevengames-webrtc.vercel.app"
+  }
+}
