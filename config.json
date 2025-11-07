@@ -1,0 +1,8 @@
+{
+    "render_mix_api": "https://swevng-cjevdpdtcmehgaea.centralindia-01.azurewebsites.net/api",
+    "app_domain": "https://swevengames.vercel.app",
+    "cookie_domain": "swevengames.vercel.app",
+    "webrtc_service_host": "https://swevng-cjevdpdtcmehgaea.centralindia-01.azurewebsites.net",
+    "webrtc_service_prefix": "/api/v2",
+    "IsDev": false
+}
